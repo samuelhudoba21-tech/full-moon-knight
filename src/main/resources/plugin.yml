@@ -1,0 +1,4 @@
+name: MoonKnight
+version: '2.0'
+main: sk.moonknight.MoonKnightPlugin
+api-version: '26.3'
